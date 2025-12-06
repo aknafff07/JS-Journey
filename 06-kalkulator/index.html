@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kalkulator JS & Tailwind</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-slate-900 flex items-center justify-center h-screen">
+    <div class="bg-grayy-800 p-6 rounded-2xl shadow-2xl w-80">
+      <div class="mb-4">
+        <input
+          type="text"
+          id="display"
+          readonly
+          class="w-full bg-gray-700 text-white text-right text-3xl p-4 rounded-lg focus:outline-none placeholder-gray-400"
+          placeholder="0"
+        />
+      </div>
+      <div class="grid grid-cols-4 gap-3">
+        <button
+          class="btn col-span-2 bg-red-500 hover:bg-red-600 text-white"
+          data-action="clear"
+        >
+          AC
+        </button>
+        <button
+          class="btn bg-gray-600 hover:bg-gray-500 text-white"
+          data-action="delete"
+        >
+          DEL
+        </button>
+        <button
+          class="btn bg-orange-500 hover:bg-orange-600 text-white"
+          data-value="/"
+        >
+          ÷
+        </button>
+
+        <button
+          class="btn bg-gray-200 hover:bg-white text-gray-800"
+          data-value="7"
+        >
+          7
+        </button>
+        <button
+          class="btn bg-gray-200 hover:bg-white text-gray-800"
+          data-value="8"
+        >
+          8
+        </button>
+        <button
+          class="btn bg-gray-200 hover:bg-white text-gray-800"
+          data-value="9"
+        >
+          9
+        </button>
+        <button
+          class="btn bg-orange-500 hover:bg-orange-600 text-white"
+          data-value="*"
+        >
+          ×
+        </button>
+
+        <button
+          class="btn bg-gray-200 hover:bg-white text-gray-800"
+          data-value="4"
+        >
+          4
+        </button>
+        <button
+          class="btn bg-gray-200 hover:bg-white text-gray-800"
+          data-value="5"
+        >
+          5
+        </button>
+        <button
+          class="btn bg-gray-200 hover:bg-white text-gray-800"
+          data-value="6"
+        >
+          6
+        </button>
+        <button
+          class="btn bg-orange-500 hover:bg-orange-600 text-white"
+          data-value="-"
+        >
+          -
+        </button>
+
+        <button
+          class="btn bg-gray-200 hover:bg-white text-gray-800"
+          data-value="1"
+        >
+          1
+        </button>
+        <button
+          class="btn bg-gray-200 hover:bg-white text-gray-800"
+          data-value="2"
+        >
+          2
+        </button>
+        <button
+          class="btn bg-gray-200 hover:bg-white text-gray-800"
+          data-value="3"
+        >
+          3
+        </button>
+        <button
+          class="btn bg-orange-500 hover:bg-orange-600 text-white"
+          data-value="+"
+        >
+          +
+        </button>
+
+        <button
+          class="btn col-span-2 bg-gray-200 hover:bg-white text-gray-800"
+          data-value="0"
+        >
+          0
+        </button>
+        <button
+          class="btn bg-gray-200 hover:bg-white text-gray-800"
+          data-value="."
+        >
+          .
+        </button>
+        <button
+          class="btn bg-green-500 hover:bg-green-600 text-white"
+          data-action="calculate"
+        >
+          =
+        </button>
+      </div>
+    </div>
+
+    <style type="text/tailwindcss">
+        @layer components {
+            .btn {
+                @apply font-bold py-4 rounded-lg text-xl transition duration-200 active:scale-95;
+            }
+        }
+    </style>
+
+    <script src="app.js"></script>
+  </body>
+</html>

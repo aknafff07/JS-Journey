@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App Modern</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-indigo-950 min-h-screen flex items-center justify-center font-sans text-white">
+
+    <div class="w-full max-w-lg bg-indigo-900 p-8 rounded-2xl shadow-2xl border border-indigo-800">
+        
+        <div id="quiz-area">
+            <div class="flex justify-between text-indigo-300 text-sm font-bold mb-6 uppercase tracking-wider">
+                <span id="question-number">Soal 1 / 5</span>
+                <span id="score-display">Score: 0</span>
+            </div>
+
+            <h2 id="question-text" class="text-2xl font-bold mb-8 h-20 flex items-center">
+                Loading Question...
+            </h2>
+
+            <div id="answer-buttons" class="flex flex-col space-y-3">
+                </div>
+
+            <button id="next-btn" 
+                class="hidden w-full mt-8 bg-pink-500 hover:bg-pink-600 text-white font-bold py-3 rounded-xl shadow-lg transition transform active:scale-95">
+                Lanjut Soal Berikutnya →
+            </button>
+        </div>
+
+        <div id="result-area" class="hidden text-center">
+            <img src="https://cdn-icons-png.flaticon.com/512/190/190411.png" alt="Trophy" class="w-24 h-24 mx-auto mb-6">
+            <h2 class="text-3xl font-bold mb-2">Selesai!</h2>
+            <p class="text-indigo-300 mb-6">Kamu berhasil menjawab</p>
+            
+            <div class="text-5xl font-bold text-pink-400 mb-8">
+                <span id="final-score">0</span> / <span id="total-questions">0</span>
+            </div>
+
+            <button onclick="location.reload()" 
+                class="bg-white text-indigo-900 font-bold py-3 px-8 rounded-full hover:bg-gray-200 transition">
+                Main Lagi
+            </button>
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
